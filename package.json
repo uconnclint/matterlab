@@ -1,0 +1,18 @@
+{
+  "name": "matterlab",
+  "version": "0.2.0",
+  "private": true,
+  "description": "A kid-friendly states-of-matter simulator.",
+  "scripts": {
+    "start": "python3 -m http.server 4173",
+    "check": "node --check assets/matterlab-enhancements.js",
+    "open:file": "open index.html",
+    "open:local": "open http://127.0.0.1:4173/"
+  },
+  "keywords": [
+    "science",
+    "education",
+    "states-of-matter",
+    "kids"
+  ]
+}
